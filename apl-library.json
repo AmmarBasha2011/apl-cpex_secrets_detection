@@ -1,0 +1,20 @@
+{
+  "name": "cpex_secrets_detection",
+  "package": "cpex-secrets-detection",
+  "version": "1.0.0",
+  "title": "مكتبة cpex_secrets_detection للغة APL",
+  "description": "مكتبة cpex_secrets_detection للغة APL. كلمات عربية للغة APL تلف حزمة cpex_secrets_detection.",
+  "entry": "cpex_secrets_detection_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cpex-secrets-detection"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cpex_secrets_detection"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cpex_secrets_detection"
+}
