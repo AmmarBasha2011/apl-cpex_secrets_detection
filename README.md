@@ -1,3 +1,5 @@
+Last updated: 2026-12-19
+
 # مكتبة cpex_secrets_detection للغة APL
 
 مكتبة cpex_secrets_detection للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cpex_secrets_detection`.
